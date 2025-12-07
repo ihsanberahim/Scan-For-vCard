@@ -1,0 +1,7 @@
+{
+  "name": "vCard Camera",
+  "description": "Scan business cards using AI to instantly generate vCards and QR codes for easy contact sharing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
